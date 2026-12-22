@@ -1,0 +1,3 @@
+# Schedina Live - app-ads.txt
+# Publisher ID AdMob: pub-5917789959926115
+google.com, pub-5917789959926115, DIRECT, f08c47fec0942fa0
